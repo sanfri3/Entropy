@@ -438,7 +438,7 @@ let piUser = null;
 
 async function initPi() {
   try {
-    await Pi.init({ version: "2.0", sandbox: true });
+    await Pi.init({ version: "2.0", sandbox: false });
     console.log("Pi SDK initialized (sandbox)");
   } catch (e) {
     console.warn("Pi.init failed:", e);
